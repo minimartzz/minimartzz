@@ -50,7 +50,7 @@
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled issue [#45](https://github.com/minimartzz/trakka/issues/45) in [minimartzz/trakka](https://github.com/minimartzz/trakka)
+1. 🔒 Closed issue [#43](https://github.com/minimartzz/trakka/issues/43) in [minimartzz/trakka](https://github.com/minimartzz/trakka)
 <!--END_SECTION:activity-->
 
 ---
