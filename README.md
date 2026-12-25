@@ -50,7 +50,7 @@
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#57](https://github.com/minimartzz/trakka/issues/57) in [minimartzz/trakka](https://github.com/minimartzz/trakka)
+1. 💪 Opened PR [#68](https://github.com/minimartzz/trakka/pull/68) in [minimartzz/trakka](https://github.com/minimartzz/trakka)
 <!--END_SECTION:activity-->
 
 ---
